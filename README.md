@@ -1,6 +1,6 @@
 # Merhaba, ben Ahmed 👋
 
-**Yazılım mühendisliği 1. sınıf öğrencisiyim.** Kod yazıyorum, oyun yapıyorum, kalıp ve grafik tasarımla uğraşıyorum.
+**Yazılım mühendisliği 2. sınıf öğrencisiyim.** Kod yazıyorum, oyun yapıyorum, kalıp ve grafik tasarımla uğraşıyorum.
 
 ### 🚀 Projelerim
 | Proje | Ne? |
